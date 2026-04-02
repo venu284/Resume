@@ -4,6 +4,7 @@
 % Based off of: https://github.com/sb2nov/resume
 % License : MIT
 %------------------------
+ 
 
 \documentclass[letterpaper,11pt]{article}
 
@@ -58,7 +59,7 @@
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}\item
+  \vspace{-1pt}\item[]
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
@@ -66,14 +67,14 @@
 }
 
 \newcommand{\resumeProjectHeading}[4]{
-    \item
+    \item[]
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small\textbf{#1} - \small\emph{#2} & \small\href{#4}{[GitHub]} \hspace{0.5em} #3 \\
+      \small\textbf{#1} - \small\emph{#2} & \small\href{#4}{[GitHub Link]} \hspace{0.5em} #3 \\
     \end{tabular*}\vspace{-5pt}
 }
 
 \newcommand{\resumePublicationsHeading}[2]{
-    \item
+    \item[]
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
     \end{tabular*}\vspace{-6pt}
@@ -88,114 +89,113 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
-
+ 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+ 
 \begin{document}
-
+ 
 %----------HEADING------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
    \textbf{\Large Venu Dattathreya Vemuru} & Email: {venudattathreya@gmail.com}\\
-   \href{https://www.linkedin.com/in/venu-dattathreya-vemuru-a5020b225}{LinkedIn} \hspace{1em} \href{https://github.com/venu284}{GitHub} & Mobile: {+1-(706)-380-2548} \\
+   \href{https://www.linkedin.com/in/venuvemuru/}{LinkedIn} \hspace{1em} \href{https://github.com/venu284}{GitHub} & Mobile: +1-(706)-380-2548 \\
 \end{tabular*}
-
-
+ 
+ 
 %-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
       {University of Georgia}{Athens, GA}
-      {Master of Science in Computer Science; GPA: 3.7}{Aug 2024 - May 2026(Expected)}
-      \resumeItemListStart
-        \resumeItem{Relevant Coursework: Algorithm Optimization, Data Structures and Algorithms, Machine Learning, Database}
-      \resumeItemListEnd
+      {Master of Science in Computer Science; GPA: 3.84}{Aug 2024 - Dec 2026}
    \resumeSubheading
-     {RMK Engineering College}{Chennai, India}
-      {Bachelor of Science in Computer Science; GPA: 3.74}{Aug 2020 - May 2024}
+     {RMK Engineering College}{India}
+      {Bachelor of Science in Computer Science; GPA: 3.7}{Aug 2020 - May 2024}
 \resumeSubHeadingListEnd
-
-
-
-
-%-----------EXPERIENCE-----------
+ 
+ 
 \section{Experience}
 \resumeSubHeadingListStart
-
+ 
   \resumeSubheading
-  {Full Stack Developer}{May 2025 - Present}
-  {University of Georgia - SER-CAT Lab}{Athens, GA}
+  {Graduate Research Assistant -- Software Developer}{Dec 2025 -- Present}
+  {University of Georgia -- SER-CAT Lab}{Athens, GA}
   \resumeItemListStart
-    \resumeItem{Developing enterprise web application using Drupal, PHP, JavaScript, and MySQL on Pantheon Hosting, architecting data migration workflows for 10,000+ scientific records with superfish jQuery navigation system}
-    \resumeItem{Leading iterative development process with lab directors and faculty, gathering requirements, implementing features, and incorporating feedback through prototyping cycles using Git Dev/Test/Live deployment pipeline}
-    \resumeItem{Building responsive interface serving 19+ research institutions and 500+ researchers, optimizing user experience and performance on cloud infrastructure with continuous integration workflows}
+    \resumeItem{Promoted to sole-develop a scheduling automation system replacing 15 years of manual beam time allocation at SER-CAT, automating {\raise.17ex\hbox{$\scriptstyle\sim$}}\$4.5M in annual beam time across 20 institutions}
+    \resumeItem{Assigned the current active run schedule for 20 institutions, then designed a 6-phase constraint-satisfaction engine with deficit-based fairness optimization and 20 tunable parameters}
+    \resumeItem{Built React application with role-based portals, calendar-based preference submission, conflict log visualization, and fairness dashboard, deployed on Vercel}
   \resumeItemListEnd
-  
-\resumeSubheading
-  {Machine Learning Researcher}{Jan 2025 - Present}
-  {University of Georgia - Soybean Breeding and Genetics Laboratory}{Athens, GA}
+ 
+  \resumeSubheading
+  {Full Stack Developer}{Aug 2025 -- Dec 2025}
+  {University of Georgia -- SER-CAT Lab}{Athens, GA}
   \resumeItemListStart
-    \resumeItem{Architected ML pipeline using Python, PyTorch, and scikit-learn with two-stage architecture that processed 1,512 genomic samples over 10-year dataset, achieving 84\% accuracy improvement over baseline GBLUP model}
-    \resumeItem{Implemented dimensionality reduction techniques (like PCA and autoencoders) to transform 10,000+ features into optimal subsets}
-    \resumeItem{Collaborated with postdoctoral researchers and faculty to build cross-platform ML system integrating Python and R, implementing GPU-accelerated workflows that reduced analysis time by 60\%}
+    \resumeItem{Owned end-to-end development of SER-CAT website using Drupal, PHP, JavaScript, and MySQL, replacing an outdated site with a responsive portal for all member institutions}
+    \resumeItem{Redesigned site architecture and UI/UX to streamline discovery of beamline information and membership processes, improving navigation for researchers across 19 institutions}
   \resumeItemListEnd
-
-    \resumeSubheading
-      {Computer Vision Researcher}{Jan 2025 - May2025}
-      {University of Georgia - Wallace Lab}{Athens, GA}
-      \resumeItemListStart
-        \resumeItem{Developing computer vision system for automated brace root health assessment, implementing 7+ deep learning architectures (UNet3+, ResNet50-UNet, Attention UNet) in TensorFlow to achieve 71\% segmentation accuracy}
-        \resumeItem{Engineered ML pipeline using Python and OpenCV to automate root counting and image analysis, designing custom loss functions and data augmentation techniques that reduced manual measurement time by 90\% for brace root images}
-        \resumeItem{Built semantic segmentation models with 50M+ parameters using TensorFlow Keras, optimizing GPU performance and implementing custom data generators to advance ongoing research}
-      \resumeItemListEnd
-
-
-      
-  \resumeSubHeadingListEnd
-
+ 
+  \resumeSubheading
+  {Machine Learning Researcher}{Jan 2025 --  May 2025}
+  {University of Georgia -- Soybean Breeding and Genetics Laboratory}{Athens, GA}
+  \resumeItemListStart
+    \resumeItem{Developed two-stage genomic prediction pipeline in Python and R, combining dimensionality reduction with ML models to achieve up to 84\% accuracy improvement over baseline across 1,512 soybean breeding lines}
+    \resumeItem{Implemented chromosome-wise autoencoder architecture in PyTorch with GPU acceleration, training 20 encoders to compress 4,104 SNP markers into optimized latent representations}
+    \resumeItem{Co-authored journal paper (in review), contributing autoencoder implementation and validation of 24 DR-model combinations across a 10-year breeding dataset}
+  \resumeItemListEnd
+ 
+\resumeSubHeadingListEnd
+ 
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
-
-   
-
-    \resumeProjectHeading
-          {Student Identification Management}{Python, Flask, OpenCV}{Jan 2025}{https://github.com/venu284/Student-Identification-Management.git}
-          \resumeItemListStart
-            \resumeItem{Built and deployed facial recognition attendance system using Python, Flask, and OpenCV achieving 95\% accuracy for professor's classes serving 180+ students across multiple semesters}
-            \resumeItem{Developed RESTful API architecture with real-time video processing and optimized SQLite queries, reducing database load by 90\% while ensuring zero camera resource conflicts}
-          \resumeItemListEnd
-
-    \resumeProjectHeading
-         {Cinema Booking System}{Next.js, React, Node.js, MongoDB, Tailwind CSS}{Feb 2025}
-         {https://github.com/venu284/e-cinema-booking.git}
-         \resumeItemListStart
-            \resumeItem{Developed full-stack cinema booking platform using Next.js, React, and Node.js with 9+ Mongoose MongoDB schemas, implementing real-time seat reservations and atomic transactions to eliminate double-booking conflicts}
-            \resumeItem{Optimized application performance through SSR/SSG strategies, centralized API architecture, and database-level locking mechanisms, improving page load speeds and code maintainability}
+ 
+      \resumeProjectHeading
+        {Sky Hop -- Airline Booking System}{Java, Spring Boot, React, MySQL, JWT}{Mar 2025}
+        {https://github.com/venu284/Flight-Booking.git}
+        \resumeItemListStart
+          \resumeItem{Architected full-stack booking system with Java Spring Boot REST APIs and React frontend, implementing JWT authentication and parameterized queries to prevent SQL injection}
+          \resumeItem{Designed normalized MySQL schema (6 tables, 7 foreign keys, 3NF) and led a 5-member team through end-to-end development of secure booking transactions}
         \resumeItemListEnd
-              
+ 
+      \resumeProjectHeading
+        {Cinema Booking System}{Next.js, React, Node.js, MongoDB}{Feb 2025}
+        {https://github.com/venu284/e-cinema-booking.git}
+        \resumeItemListStart
+          \resumeItem{Developed full-stack booking platform solving double-booking conflicts, implementing atomic transactions and database-level locking across 9 Mongoose schemas}
+          \resumeItem{Optimized page load performance through SSR/SSG rendering strategies and centralized API architecture, improving load times and code maintainability}
+        \resumeItemListEnd
+ 
+      %\resumeProjectHeading
+        %{Student Identification Management}{Python, Flask, OpenCV}{Jan 2025}{https://github.com/venu284/Student-Identification-Management.git}
+       % \resumeItemListStart
+       %   \resumeItem{Sole developer of facial recognition attendance system eliminating manual roll-call, achieving 95\% accuracy for 180+ students per semester}
+        %  \resumeItem{Designed RESTful API with real-time video processing and optimized SQLite queries, reducing database load by 90\% with zero resource conflicts}
+      %  \resumeItemListEnd
+ 
     \resumeSubHeadingListEnd
-
-
+ 
+ 
 %-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \item{
-      \textbf{Programming Languages:} Java, Python, C++, JavaScript, SQL, HTML, CSS \\
-      \textbf{Packages and Tools:} PyTorch, TensorFlow, scikit-learn, Keras, OpenCV, Pandas, NumPy, Matplotlib, React, Spring Boot, Node.js, Flask, Git, Linux, Docker, REST APIs, CI/CD, MySQL, PostgreSQL, MongoDB \\
-     }
- \end{itemize}
-
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item{
+   \textbf{Languages:} Java, Python, JavaScript, SQL, PHP, HTML, CSS \\
+   \textbf{Frameworks:} Spring Boot, React, Next.js, Node.js, Flask, Vite, Drupal, Tailwind CSS \\
+   \textbf{AI/ML:} PyTorch, scikit-learn, OpenCV \\
+   \textbf{Tools \& Infrastructure:} Git, Docker, Linux, REST APIs, CI/CD, Vercel, MySQL, PostgreSQL, MongoDB
+   }
+\end{itemize}
+ 
 %-----------Publications-----------
  \section{Publications}
 \resumeSubHeadingListStart
   \resumePublicationsHeading
-     {Dimensionality Reduction Improves Genomic Prediction - \textit{In Preparation}}{May 2025}
+     {Dimensionality Reduction Improves Genomic Prediction - \textit{In Review}}{Oct 2025}
 \resumePublicationsHeading
    {\href{https://ieeexplore.ieee.org/document/10369555}{Enhancing Image Deblurring Algorithm Selection and Performance Evaluation for CCTV}}{Jan 2024}
 \resumeSubHeadingListEnd
-
-
+ 
+ 
 \end{document}
 
 
