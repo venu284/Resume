@@ -1,4 +1,3 @@
-
 name: Update Resume in README
 
 on:
@@ -7,44 +6,49 @@ on:
       - 'resume.tex'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          
+
       - name: Setup LaTeX
-        uses: xu-cheng/latex-action@v2
+        uses: xu-cheng/latex-action@v3
         with:
           root_file: resume.tex
-          
-      - name: Convert PDF to PNG
+
+      - name: Convert PDF first page to PNG (deterministic)
         run: |
           sudo apt-get update
-          sudo apt-get install -y poppler-utils imagemagick ghostscript
-          sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' /etc/ImageMagick-6/policy.xml
-          # Added background white color to the PNG conversion
-          convert -density 300 resume.pdf -background white -alpha remove -alpha off -quality 100 resume.png
-          
-      - name: Update README
+          sudo apt-get install -y poppler-utils
+          pdftoppm -png -singlefile -f 1 -r 220 resume.pdf resume
+
+      - name: Update README (cache-busted image URL)
         run: |
-          cat > README.md << 'EOL'
+          cat > README.md << EOL
           # Venu Dattathreya Vemuru - Resume
           This repository contains my professional resume created with LaTeX.
           ## Current Resume
-          ![Resume](resume.png)
+          ![Resume](resume.png?v=${GITHUB_SHA})
           ## How to Use
           1. Clone this repository
           2. Edit `resume.tex` file
           3. Compile with LaTeX or use Overleaf
           EOL
-          
-      - name: Commit and push
+
+      - name: Commit and push if changed
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add README.md resume.pdf resume.png
-          git commit -m "Update README with latest resume" || echo "No changes to commit"
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Update resume artifacts and README image reference"
           git push
