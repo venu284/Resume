@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-readme-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
@@ -37,7 +41,7 @@ jobs:
           ![Resume](resume.png?v=${GITHUB_SHA})
           ## How to Use
           1. Clone this repository
-          2. Edit `resume.tex` file
+          2. Edit \`resume.tex\` file
           3. Compile with LaTeX or use Overleaf
           EOL
 
@@ -51,4 +55,5 @@ jobs:
             exit 0
           fi
           git commit -m "Update resume artifacts and README image reference"
+          git pull --rebase origin "$GITHUB_REF_NAME"
           git push
