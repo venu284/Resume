@@ -1,89 +1,109 @@
 %-------------------------
-% Venu Dattathreya Vemuru — SWE / Backend / Full-Stack (one page, ATS, Google XYZ)
+% Venu Dattathreya Vemuru — SWE / Backend / Full-Stack
 %------------------------
 \documentclass[letterpaper,11pt]{article}
-\usepackage{latexsym}\usepackage[empty]{fullpage}\usepackage{titlesec}
+\usepackage{latexsym}\usepackage[letterpaper, margin=0.5in, top=32pt]{geometry}\usepackage{titlesec}
 \usepackage[usenames,dvipsnames]{color}\usepackage{enumitem}
 \usepackage[hidelinks, bookmarks=false]{hyperref}\usepackage{fancyhdr}
 \usepackage[english]{babel}\usepackage{tabularx}\input{glyphtounicode}
 \pagestyle{fancy}\fancyhf{}\fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}
-\addtolength{\oddsidemargin}{-0.6in}\addtolength{\evensidemargin}{-0.6in}
-\addtolength{\textwidth}{1.15in}\addtolength{\topmargin}{-0.7in}\addtolength{\textheight}{1.4in}
-\urlstyle{same}\raggedbottom\raggedright\setlength{\tabcolsep}{0in}
-\titleformat{\section}{\vspace{-8pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+% Equal 0.5in visible margins on all sides (2026-11-09). top=32pt offsets the name font's
+% 4pt top bearing, so the first ink sits 0.5in from the top edge like the other three sides.
+\urlstyle{same}\flushbottom\raggedright\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\bfseries\large\raggedright}{}{0em}{}[\color{black}\titlerule]
+% Uniform spacing (2026-11-09): every gap of one kind uses exactly one value, set here only.
+% Leftover page height is shared equally by every section gap, so the page ends at the bottom margin.
+\titlespacing*{\section}{0pt}{7pt plus 1fill}{4pt}
 \pdfgentounicode=1
-\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-3pt}}}}
-\newcommand{\resumeSubheading}[4]{\vspace{-1pt}\item[]
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\ \textit{\small#3} & \textit{\small #4} \\ \end{tabular*}\vspace{-6pt}}
-\newcommand{\resumeProjectHeading}[3]{\item[]
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \small\textbf{#1} $|$ \small\emph{#2} & \small #3 \\ \end{tabular*}\vspace{-5pt}}
-\newcommand{\resumePublicationsHeading}[2]{\item[]
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \small#1 & \small#2 \\ \end{tabular*}\vspace{-6pt}}
-\renewcommand{\labelitemii}{$\bullet$}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+% ATS: never hyphenate words across lines, so every keyword extracts whole
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\hypersetup{pdftitle={Venu Dattathreya Vemuru - Resume}, pdfauthor={Venu Dattathreya Vemuru},
+  pdfsubject={Software Engineer Resume}}
+\newcommand{\ulink}[2]{\href{#1}{\raisebox{0pt}[\height][0pt]{\underline{#2}}}}
+\newcommand{\resumeItem}[1]{\item #1}
+% {Organization}{Dates}{Role or degree}{Location}
+\newcommand{\resumeSubheading}[4]{\item
+  \begin{tabular*}{\linewidth}[b]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textbf{\small #2} \\ \textit{\small#3} & \textit{\small #4} \end{tabular*}}
+% Second role at the same organization: {Role}{Dates}
+\newcommand{\resumeSubSubheading}[2]{\item
+  \begin{tabular*}{\linewidth}[b]{l@{\extracolsep{\fill}}r}
+    \textit{\small#1} & \textit{\small #2} \end{tabular*}}
+% {Name | stack}{link}
+\newcommand{\resumeProjectHeading}[2]{\item
+  \begin{tabular*}{\linewidth}[b]{l@{\extracolsep{\fill}}r}
+    \small#1 & \small#2 \end{tabular*}}
+\newcommand{\resumePublicationsHeading}[2]{\item
+  \begin{tabular*}{\linewidth}[b]{p{0.85\linewidth}@{\extracolsep{\fill}}r}
+    \small#1 & \small#2 \end{tabular*}\vspace{-2pt}}
+% Entries with no bullets underneath (education): trim the row strut so gaps match bulleted entries
+\newcommand{\resumeEducation}[4]{\resumeSubheading{#1}{#2}{#3}{#4}\vspace{-2pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=3pt, topsep=0pt, parsep=0pt, partopsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+\newcommand{\resumeItemListStart}{\vspace{-10pt}\begin{itemize}[label={-}, leftmargin=0.3in, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt, font=\small]\small}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
 \begin{document}
 \begin{center}
     {\Huge \scshape Venu Dattathreya Vemuru} \\ \vspace{3pt}
-    \small Athens, GA $|$ (706) 380-2548 $|$ \href{mailto:venudattathreya@gmail.com}{venudattathreya@gmail.com} \\ \vspace{2pt}
-    \href{https://www.linkedin.com/in/venuvemuru/}{linkedin.com/in/venuvemuru} $|$
-    \href{https://github.com/venu284}{github.com/venu284} $|$
-    \href{https://scholar.google.com/citations?user=a3CSqKAAAAAJ&hl=en}{Google Scholar}
-\end{center}\vspace{-6pt}
+    \small (706) 380-2548 $|$ \ulink{mailto:venudattathreya@gmail.com}{venudattathreya@gmail.com} $|$
+    \ulink{https://www.linkedin.com/in/venuvemuru/}{linkedin.com/in/venuvemuru} $|$
+    \ulink{https://github.com/venu284}{github.com/venu284} $|$
+    \ulink{https://scholar.google.com/citations?user=a3CSqKAAAAAJ&hl=en}{Google Scholar}
+\end{center}\vspace{-12pt}
 \section{Education}
   \resumeSubHeadingListStart
-    \resumeSubheading{University of Georgia}{Athens, GA}{Master of Science in Computer Science; GPA: 3.84}{Aug 2024 -- Dec 2026}
-    \resumeSubheading{RMK Engineering College}{India}{Bachelor of Science in Computer Science; GPA: 3.70}{Aug 2020 -- May 2024}
-  \resumeSubHeadingListEnd
+    \resumeEducation{University of Georgia}{Aug 2024 -- May 2027}{Master of Science in Computer Science \textup{(GPA: 3.84/4.00)}}{Georgia, USA}
+    \resumeEducation{RMK Engineering College}{Aug 2020 -- May 2024}{Bachelor of Science in Computer Science \textup{(GPA: 3.70/4.00)}}{Tamil Nadu, India}
+  \resumeSubHeadingListEnd\vspace{2pt}
+\section{Technical Skills}
+\vspace{2pt}\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+  %% One skills block for both resumes (Venu, 2026-11-09): identical in venu_resume_swe.tex and venu_resume_ml.tex.
+  %% Not listed: TypeScript, CUDA standalone, TensorRT, Spring Boot, Vitest.
+  \small{\item{\textbf{Languages:} Python, JavaScript, Java \\
+   \textbf{Frameworks \& Libraries:} React, Node.js, Next.js, Tailwind CSS, Vite, Drizzle ORM, PyTorch \\
+   \textbf{ML \& AI:} autoencoders, dimensionality reduction, quantized inference (4-bit NF4), LLM evaluation, statistical testing \\
+   \textbf{Databases \& Cloud:} PostgreSQL, MySQL, MongoDB, Vercel (serverless) \\
+   \textbf{Tools:} Git, Linux, Docker, REST APIs, JWT auth, Drupal}}
+\end{itemize}
 \section{Experience}
 \resumeSubHeadingListStart
-  \resumeSubheading{Software Engineer, Graduate Research Assistant}{Dec 2025 -- Present}{University of Georgia -- SER-CAT}{Athens, GA}
+  \resumeSubheading{SER-CAT, University of Georgia}{Dec 2025 -- Present}{Software Engineer, Graduate Research Assistant}{Georgia, USA}
   \resumeItemListStart
-    \resumeItem{Automated a decade-old manual scheduling process for a 20+ institution synchrotron consortium by architecting and shipping a production web application as sole developer and now live, scheduling beam time funded by \$2-3M in annual member share revenue across two completed runs}
-    \resumeItem{Designed the allocation algorithm from a stakeholder fairness mandate rather than a spec a deterministic greedy engine on a 1,325-line, zero-dependency core delivering schedules accepted as generated: fewer than 3 change requests against 100+ assignments ($>$97\%)}
-    \resumeItem{Cut non-preferred placements 35\% $\to$ 30\% and cross-institution satisfaction spread by 26\% by replacing weighted-sum priority scoring with a leximin objective that maximizes the worst-served institution, validated against a completed production run}
-    \resumeItem{Built the full stack end-to-end: a React SPA with role-based member/admin portals (20 routes), 44 serverless endpoints, and an 18-table Postgres schema deployed on Vercel}
+    \resumeItem{Shipped a full-stack platform as sole developer to schedule time on X-ray beamlines at Argonne National Laboratory for 50+ researchers across 20+ institutions, replacing a decade-old manual process}
+    \resumeItem{Designed and implemented a fair-share allocation algorithm that generates each run's schedule in under a second, with $>$99\% of 300+ assignments accepted unchanged}
+    \resumeItem{Proposed and shipped a fairer scoring model after analyzing Run 1 data and director feedback for edge cases, cutting off-preference placements from 35\% to 30\% and making preference fulfillment 26\% more even across institutions}
   \resumeItemListEnd
-  \resumeSubheading{Full Stack Engineer}{Aug 2025 -- Dec 2025}{University of Georgia -- SER-CAT}{Athens, GA}
+  \resumeSubSubheading{Full Stack Engineer}{\ulink{https://sercat.franklinresearch.uga.edu}{Live Site} $|$ Aug 2025 -- Dec 2025}
   \resumeItemListStart
-    \resumeItem{Cut SER-CAT's website cost from \$10K/year to \$0 by coordinating with Argonne National Laboratory's Advanced Photon Source (a U.S. Dept.\ of Energy facility) to decommission the legacy site and rebuilding it on the University of Georgia's managed CMS returning content ownership to the consortium's own directors}
-    \resumeItem{Rebuilt a 5-module Drupal site as native content types and Views under a no-custom-code constraint, working requirements directly with consortium directors 46 pages, science highlights 1 $\to$ 8; still maintained in production on Drupal 11 (\href{https://sercat.franklinresearch.uga.edu}{live site})}
+    \resumeItem{Cut hosting costs from \$10K/year to \$0 by migrating SER-CAT's website from Argonne National Laboratory to the University of Georgia's managed platform}
+    \resumeItem{Rebuilt the entire site in Drupal around member and researcher needs, showcasing SER-CAT's beamlines and remote data collection services with one-click access to proposals, safety forms, and beam time schedules}
   \resumeItemListEnd
-  \resumeSubheading{Machine Learning Researcher}{Jan 2025 -- May 2025}{University of Georgia --Soybean Breeding \& Genetics Laboratory}{Athens, GA}
+  \resumeSubheading{Soybean Breeding \& Genetics Lab, University of Georgia}{Jan 2025 -- May 2025}{Machine Learning Researcher}{Georgia, USA}
   \resumeItemListStart
-    \resumeItem{Built the deep-learning arm of a genomic-prediction study 20 chromosome-wise autoencoders (PyTorch/CUDA) compressing 4,104 SNP markers into a 640-dim representation after diagnosing a single full-genome model as an ill-posed $p \gg n$ problem}
-    \resumeItem{Improved top-performer identification by up to 30\% (top-quartile hit rate) with the autoencoder track, within a study reaching up to 84\% relative gain in predictive correlation over naive baselines; co-authored paper under submission}
+    \resumeItem{Trained 20 chromosome-wise PyTorch autoencoders to condense 4,104 genetic markers into 640 features, helping breeders predict high-yield soybean lines from DNA before field trials}
+    \resumeItem{Raised top-quartile hit rate by up to 30\% with the autoencoder approach, part of a co-authored study reaching up to 84\% relative gain in predictive correlation over baselines}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 \section{Projects}
   \resumeSubHeadingListStart
-    \resumeProjectHeading{LLM Evaluation Platform}{Python, PostgreSQL, Containerized Execution}{2025 -- Present}
+    %% LINKED by Venu's decision 2026-11-09; he is fixing the repo (§5A Tier 0: commit pipeline/exports/results.csv)
+    \resumeProjectHeading{\textbf{LLM Router -- Task-aware model selection} $|$ \emph{Python, PostgreSQL, Docker}}{\ulink{https://github.com/venu284/LLM_Comparison}{\textbf{GitHub Link}}}
       \resumeItemListStart
-        \resumeItem{Built a benchmark harness executing LLM-generated code against real test suites in isolated containers, evaluating 5 open-weight models across 65 hand-authored web-development tasks with reference solutions and buggy fixtures}
-        \resumeItem{Pre-registered four hypotheses before data collection, then rejected the model-routing hypothesis and proved it unreachable the oracle ceiling capped any router at +8.6\% against the +15\% required}
+        \resumeItem{Building a task-aware LLM router that chooses among 5 open-weight models by expected quality, latency, and token use, scoring their code against real test suites in isolated containers on 65 web-development tasks}
+        \resumeItem{Proved routing could not beat the best single model by the targeted 15\%, since even a perfect router capped at +8.6\%, and traced the router's shortfall to over-weighted token and latency scores}
       \resumeItemListEnd
-    \resumeProjectHeading{Cinema Booking System}{Next.js, React, Node.js, MongoDB}{Feb 2025}
+    %% LINKED by Venu's decision 2026-11-09; he is fixing the repo (§5B Tier 0: label measured vs modeled rows)
+    \resumeProjectHeading{\textbf{LLM Inference Benchmarking -- GPU serving frameworks} $|$ \emph{PyTorch, CUDA, Quantization}}{\ulink{https://github.com/venu284/llm-inference-benchmark}{\textbf{GitHub Link}}}
       \resumeItemListStart
-        \resumeItem{Led a 5-person team building a two-sided booking platform (43 endpoints, 8 models); built the showtime scheduler timezone-aware overlap detection in MongoDB ACID transactions preventing double-booking}
+        \resumeItem{Built a GPU benchmarking harness to guide framework choice for serving Mistral-7B on a consumer RTX 3090, supporting PyTorch eager, torch.compile, and TensorRT with CUDA-event timing}
+        \resumeItem{Measured 4.25$\times$ throughput at a 1.90$\times$ latency cost from batch size 1 to 8 on 4-bit Mistral-7B, and modeled when torch.compile's up-front compile time pays for itself}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
-\section{Technical Skills}
-\begin{itemize}[leftmargin=0.15in, label={}]
-  \item{\textbf{Languages:} Python, Java, JavaScript, SQL, R, PHP, HTML, CSS \\
-   \textbf{Frameworks \& Runtime:} React, Node.js, Next.js, Spring Boot, Flask, Drupal, Tailwind CSS \\
-   \textbf{Databases:} PostgreSQL, MySQL, MongoDB \\
-   \textbf{Tools:} Git, Linux, REST APIs, Vercel (serverless), PyTorch, scikit-learn}
-\end{itemize}
 \section{Publications}
 \resumeSubHeadingListStart
-  \resumePublicationsHeading{Dimensionality Reduction Improves Genomic Prediction - \textit{co-author, under submission}}{2025}
-  \resumePublicationsHeading{\href{https://ieeexplore.ieee.org/document/10369555}{Enhancing Image Deblurring Algorithm Selection and Performance Evaluation for CCTV} - \textit{IEEE}}{Jan 2024}
+  %% Format (Venu, 2026-11-09): title and author position only.
+  \resumePublicationsHeading{\textit{Dimensionality Reduction Improves Genomic Prediction} $|$ Second author $|$ Under review}{2025}
+  \resumePublicationsHeading{\textit{Enhancing Real-World Image Deblurring: Algorithm Selection and Performance Evaluation for CCTV} $|$ First author}{\ulink{https://ieeexplore.ieee.org/document/10369555}{Link} $|$ 2023}
 \resumeSubHeadingListEnd
 \end{document}
-
